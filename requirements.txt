@@ -1,0 +1,4 @@
+Flask
+gunicorn
+nltk
+mysql-connector-python

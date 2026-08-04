@@ -1,0 +1,217 @@
+{
+  "intents": [
+    {
+      "tag": "salam_islam",
+      "patterns": [
+        "assalamualaikum",
+        "assalamu'alaikum",
+        "assalamualaikum wr wb",
+        "assalamu alaikum",
+        "asalamualaikum"
+      ],
+      "responses": [
+        "Waalaikumsalam Warahmatullahi Wabarakatuh. Selamat datang di Fairuz Mart. Ada yang bisa kami bantu?",
+        "Waalaikumsalam. Selamat datang di Fairuz Mart, silakan bertanya ya.",
+        "Waalaikumsalam Warahmatullahi Wabarakatuh. Ada yang ingin Anda tanyakan tentang Fairuz Mart?"
+      ]
+    },
+    {
+      "tag": "salam_umum",
+      "patterns": [
+        "hai",
+        "haii",
+        "halo",
+        "hallo",
+        "selamat pagi",
+        "selamat siang",
+        "selamat sore",
+        "selamat malam",
+        "permisi"
+      ],
+      "responses": [
+        "Halo! Selamat datang di Fairuz Mart. Ada yang bisa kami bantu?",
+        "Hai! Ada yang ingin Anda tanyakan tentang Fairuz Mart?",
+        "Selamat datang di Fairuz Mart. Silakan bertanya ya!"
+      ]
+    },
+    {
+      "tag": "jam_operasional",
+      "patterns": [
+        "jam buka",
+        "jam operasional",
+        "buka jam berapa",
+        "Fairuz Mart buka jam berapa",
+        "tutup jam berapa",
+        "hari apa saja buka"
+      ],
+      "responses": [
+        "Fairuz Mart buka setiap hari pukul 08.00 sampai 21.00.",
+        "Jam operasional kami setiap hari dari pukul 08.00 hingga 21.00.",
+        "Kami buka setiap hari, mulai pukul 08.00 sampai 21.00."
+      ]
+    },
+    {
+      "tag": "produk",
+      "patterns": [
+        "jual apa saja",
+        "menjual apa saja",
+        "produk apa saja yang tersedia",
+        "ada barang apa saja",
+        "menyediakan apa saja",
+        "apakah ada kebutuhan sehari hari"
+      ],
+      "responses": [
+        "Kami menyediakan berbagai kebutuhan sehari-hari seperti makanan, minuman, snack, dan kebutuhan rumah tangga.",
+        "Produk kami meliputi sembako, minuman, makanan ringan, serta kebutuhan harian lainnya.",
+        "Fairuz Mart menyediakan berbagai kebutuhan harian dengan harga terjangkau."
+      ]
+    },
+    {
+      "tag": "stok_barang",
+      "patterns": [
+        "apakah barang tersedia",
+        "stok masih ada",
+        "barang ini ada",
+        "masih ready",
+        "tersedia tidak",
+        "apakah indomie tersedia",
+        "apakah rokok tersedia",
+        "apakah sprite tersedia",
+        "stok indomie berapa",
+        "stok rokok berapa",
+        "apakah gudang garam merah tersedia",
+        "apakah magnum black tersedia",
+        "apakah sprite ada",
+        "apakah indomie goreng ayam geprek tersedia",
+        "apakah rokok magnum black, gudang garam merah, dan sprite tersedia",
+        "rokok magnum black ada berapa stok",
+        "ada berapa stok rokok magnum black",
+        "apakah rokok magnum black ada stok",
+        "magnum blak ada stok",
+        "gudang garam merah ada berapa",
+        "ada indomie sama sprite ga",
+        "ada rokok magnum black sama sprite ga",
+        "indomie sama sprite ada stok gak",
+        "gudang garam merah sama sprite ada"
+      ],
+      "responses": [
+        "Untuk memastikan ketersediaan stok, silakan tanyakan nama barang yang Anda cari.",
+        "Silakan sebutkan nama produk, kami akan bantu cek ketersediaannya.",
+        "Kami akan membantu mengecek stok jika Anda menyebutkan nama barangnya."
+      ]
+    },
+    {
+      "tag": "pemesanan",
+      "patterns": [
+        "saya mau memesan",
+        "mau memesan",
+        "mau pesan",
+        "bisa pesan",
+        "ingin memesan",
+        "saya ingin memesan",
+        "mau order",
+        "ingin order",
+        "pesan barang",
+        "mau pesan barang",
+        "mau beli"
+      ],
+      "responses": [
+        "Tentu, saya siap membantu memesan. Silakan sebutkan nama produk yang ingin dipesan beserta jumlahnya.",
+        "Siap, saya bantu mencatat pesanan Anda. Sebutkan produk yang ingin dipesan dan jumlahnya ya.",
+        "Bisa, silakan sebutkan produk yang ingin Anda pesan beserta jumlahnya."
+      ]
+    },
+    {
+      "tag": "pengiriman",
+      "patterns": [
+        "apakah ada layanan pengiriman",
+        "bisa diantar",
+        "layanan delivery",
+        "bisa kirim ke rumah",
+        "ada jasa antar"
+      ],
+      "responses": [
+        "Maaf, Fairuz Mart tidak melayani pengiriman dalam jenis apapun.",
+        "Saat ini kami belum menyediakan layanan delivery.",
+        "Pembelian hanya dapat dilakukan langsung di toko, kami belum melayani pengiriman."
+      ]
+    },
+    {
+      "tag": "pembayaran",
+      "patterns": [
+        "metode pembayaran",
+        "bayar pakai apa",
+        "cara pembayaran",
+        "bisa transfer",
+        "bisa cash atau transfer"
+      ],
+      "responses": [
+        "Pembayaran dapat dilakukan secara Qris dan transfer.",
+        "Kami menerima pembayaran Qris dan transfer.",
+        "Metode pembayaran tersedia Qris maupun transfer."
+      ]
+    },
+    {
+      "tag": "promo",
+      "patterns": [
+        "ada promo",
+        "diskon hari ini",
+        "promo apa saja",
+        "ada potongan harga",
+        "lagi ada promo tidak"
+      ],
+      "responses": [
+        "Promo tersedia pada produk tertentu. Silakan datang langsung ke toko untuk melihat promo terbaru.",
+        "Kami sering mengadakan promo menarik. Kunjungi Fairuz Mart untuk informasi promo terkini.",
+        "Informasi promo dapat dilihat langsung di toko ya."
+      ]
+    },
+    {
+      "tag": "terimakasih",
+      "patterns": [
+        "terima kasih",
+        "makasih",
+        "thanks",
+        "ok terima kasih"
+      ],
+      "responses": [
+        "Sama-sama, semoga harimu menyenangkan dan Terimakasih telah berbelanja di Fairuz Mart."
+      ]
+    },
+    {
+      "tag": "terimakasih banyak",
+      "patterns": [
+        "terimakasih banyak",
+        "makasih banyak",
+        "terimakasih banyak"
+      ],
+      "responses": [
+        "Sama-sama, semoga harimu menyenangkan dan Terimakasih telah bertanya."
+      ]
+    },
+    {
+      "tag": "closing_otomatis",
+      "patterns": [
+        "cukup",
+        "itu saja",
+        "sudah",
+        "tidak ada lagi",
+        "oke"
+      ],
+      "responses": [
+        "Terima kasih telah menghubungi Fairuz Mart. Selamat berbelanja!",
+        "Terima kasih sudah menghubungi kami. Kami tunggu kedatangannya di Fairuz Mart!",
+        "Baik, terima kasih telah menggunakan layanan Fairuz Mart. Selamat berbelanja!"
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "Maaf, saya belum memahami pertanyaan Anda. Bisa ditanyakan dengan cara lain?",
+        "Mohon maaf, pertanyaan belum dapat dipahami. Silakan coba pertanyaan lain.",
+        "Maaf, saya tidak mengerti. Silakan tanyakan seputar layanan Fairuz Mart."
+      ]
+    }
+  ]
+}

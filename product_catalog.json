@@ -1,0 +1,10 @@
+[
+  {"id": 1, "name": "Rokok Magnum Black", "stock": 12},
+  {"id": 2, "name": "Gudang Garam Merah", "stock": 10},
+  {"id": 3, "name": "Sprite 390ml", "stock": 8},
+  {"id": 4, "name": "Indomie Goreng Ayam Geprek", "stock": 8},
+  {"id": 5, "name": "Indomie Goreng Special", "stock": 10},
+  {"id": 6, "name": "Indomie Goreng Rendang", "stock": 10},
+  {"id": 7, "name": "Indomie Goreng Aceh", "stock": 10},
+  {"id": 8, "name": "Indomie Goreng Sambal Rica Rica", "stock": 8}
+]
